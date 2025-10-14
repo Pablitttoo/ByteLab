@@ -1,0 +1,40 @@
+:root{
+  --bg: #C7D2FE;       
+  --surface: #FFFFFF;
+  --text: #0F172A;
+  --text-muted: #475569;
+  --primary: #6366F1;
+  --secondary: #06B6D4;
+  --border: #BFC9F2;
+}
+
+ 
+.card{
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+  color: var(--text);
+}
+
+ 
+.btn-primary{
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: #fff;
+  border: none;
+  padding: .75rem 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+ 
+html, body, #root{
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body{ margin: 0; }
+
+.bg-bytelab{ background: var(--bg); color: var(--text); }
+

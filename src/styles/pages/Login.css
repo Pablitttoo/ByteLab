@@ -1,0 +1,47 @@
+form {
+  background-color: #fff;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+Button {
+  padding: 5px;
+  background-color: #ffffff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+utton:hover {
+  background-color: #1565c0;
+}
+
+#mensaje {
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: center;
+  font-weight: bold;
+  color: #d32f2f;
+}

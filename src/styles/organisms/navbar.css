@@ -1,0 +1,67 @@
+:root {
+  --nav-surface: #0E1526;
+  --nav-surface-2: #111A33;
+  --nav-border: #1C2540;
+  --nav-text: #E6ECFF;
+  --nav-muted: #A4B0D3;
+}
+
+nav.navbar .navbar-brand {
+  font-weight: 800;
+  letter-spacing: .2px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary) 45%, #7C3AED 70%, var(--primary));
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  animation: bl-sheen 6s linear infinite;
+}
+
+nav.navbar {
+  background: linear-gradient(180deg, var(--nav-surface), var(--nav-surface-2)) !important;
+  border-bottom: 1px solid var(--nav-border) !important;
+  padding: .5rem 0 !important;
+}
+
+
+nav.navbar .nav-link {
+  color: var(--nav-muted) !important;
+}
+
+nav.navbar .nav-link:hover,
+nav.navbar .nav-link.active {
+  color: var(--nav-text) !important;
+  text-decoration: underline;
+}
+
+
+nav.navbar .navbar-toggler {
+  border-color: var(--nav-border) !important;
+}
+
+nav.navbar .navbar-toggler-icon {
+  background-image: none !important;
+  width: 22px;
+  height: 2px;
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+nav.navbar .navbar-toggler-icon::before,
+nav.navbar .navbar-toggler-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+nav.navbar .navbar-toggler-icon::before {
+  top: -6px;
+}
+
+nav.navbar .navbar-toggler-icon::after {
+  top: 6px;
+}
